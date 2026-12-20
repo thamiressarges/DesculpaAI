@@ -38,9 +38,9 @@
 
 - [ ] Rotas implementadas: `/`, `/cadastro`, `/login`, `/gerador`, `/minhas-desculpas`, sem rotas quebradas. — _TASK-004_
 - [ ] Hook/contexto de sessão Supabase em local único (sem duplicar lógica de auth por página). — _TASK-004_
-- [ ] Componentes compartilhados implementados uma vez e reutilizados: `Brand Logo`, `Navbar` deslogado/autenticado, `Footer`, `Button`, `Pill / Filter`, `Input / Text`, `Input / Password` (mostrar/ocultar), `Textarea`, `Modal / Confirm Delete`, `Toast / Success` e variante de erro. — _TASK-003 (tokens/003-a a 003-c)_
-- [ ] Tokens de design aplicados (cor primária `#2563EB`, fundo `#F8FAFC`, superfície `#FFFFFF`, `Inter Tight` com fallback `sans-serif`), sem sombras, conforme `DESIGN_SYSTEM.md`. — _TASK-003-a (tokens); TASK-001 fornece base/tokens iniciais_
-- [ ] Layout base: container `max-width 1200px`, padding horizontal em telas pequenas, foco visível e `aria-label` em ícones. — _TASK-003-a/b_
+- [x] Componentes compartilhados implementados uma vez e reutilizados: `Brand Logo`, `Navbar` deslogado/autenticado, `Footer`, `Button`, `Pill / Filter`, `Input / Text`, `Input / Password` (mostrar/ocultar), `Textarea`, `Modal / Confirm Delete`, `Toast / Success` e variante de erro. — _TASK-003 (003-a a 003-c)_
+- [x] Tokens de design aplicados (cor primária `#2563EB`, fundo `#F8FAFC`, superfície `#FFFFFF`, `Inter Tight` com fallback `sans-serif`), sem sombras, conforme `DESIGN_SYSTEM.md`. — _TASK-003-a (tokens); TASK-001 fornece base/tokens iniciais_
+- [x] Layout base: container `max-width 1200px`, padding horizontal em telas pequenas, foco visível e `aria-label` em ícones. — _TASK-003-a/b_
 - [ ] Layout conferido contra o arquivo Penpot (`Web Application`), com decisão registrada para mobile/tablet (sem artboards nativos). — _TASK-003 (triagem); validação final TASK-015_
 - [ ] (Decisão registrada, não evidência) mobile/tablet: empilhamento de grids, container 100% max 1200px com padding 16–24px e scroll horizontal na tabela; sem arteboards no Penpot para o MVP.
 

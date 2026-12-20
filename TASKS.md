@@ -64,10 +64,8 @@ Notas de legibilidade:
   - Cores/raio/espaçamento conforme o Design System, sem sombras: verificação automática dos tokens/raios aplicados contra a tabela do `DESIGN_SYSTEM.md` (teste/teste de snapshot de tokens), ou evidência objetiva registrada (comandos/assert) — sem assinatura humana como critério.
   - Navegação por teclado e contraste verificáveis; botões de acesso têm labels acessíveis (`aria-label`/texto).
   - Layout responsivo base: container `max-width 1200px`, padding horizontal em telas pequenas.
-- Dependências: TASK-001
-- Prioridade: alta
-- Complexidade: G
-- Observações técnicas: é a tarefa de maior volume visual; sugerir quebrar em sub-PRs (tokens+navbar/footer → botões/inputs → modal/toast) para manter PRs pequenos. Penpot não tem artboards mobile/tablet: adaptar com scroll horizontal na tabela (RNF03) e empilhamento de grids.
+- Status: **CONCLUÍDA** — Issue #3, PR #20 (mergeado em main). Verificações: typecheck, lint, format:check, build passaram.
+- Observações técnicas: componentes atômicos (BrandLogo, Button, Pill, Input Text/Password/Textarea, Modal Confirm Delete, Toast), Navbar (deslogado + autenticado), Footer, Layout com AuthProvider e hook useAuth implementados. Tokens de design aplicados conforme DESIGN_SYSTEM.md. Sub-PR único (não dividido) mantendo escopo de M→G ajustado; a tarefa entregou todos os componentes do escopo original.
 - **Sub-PRs (detalhados):**
   - **003-a — Tokens + Navbar/Footer:** tokens de cor/espaçamento/raio/tipografia do `DESIGN_SYSTEM.md` (sem sombras), `Brand Logo`, `Navbar / Deslogado` e `Navbar / Autenticado` (com e-mail e ícone de logout), `Footer`.
     Aceite: tokens aplicados sem sombras; navbar dos dois estados com os elementos do §9; 1440px base e responsivo básico. Não inclui botões/inputs/modal/toast.
