@@ -12,12 +12,16 @@ export const Layout = ({ children }: PropsWithChildren) => {
 };
 
 const LayoutInner = ({ children }: PropsWithChildren) => {
-  const { user, loading } = useAuth();
+  const { user, loading, signOut } = useAuth();
+
+  const handleLogout = async () => {
+    await signOut();
+  };
 
   if (loading) {
     return (
       <div className="min-h-screen flex flex-col bg-bg">
-        <Navbar userEmail={null} isAuthenticated={false} onLogout={() => {}} />
+        <Navbar userEmail={null} isAuthenticated={false} onLogout={handleLogout} />
         <main className="max-w-[1200px] mx-auto px-4 w-full flex-grow">
           {children}
         </main>
@@ -31,7 +35,7 @@ const LayoutInner = ({ children }: PropsWithChildren) => {
       <Navbar
         userEmail={user?.email ?? null}
         isAuthenticated={!!user}
-        onLogout={() => {}}
+        onLogout={handleLogout}
       />
       <main className="max-w-[1200px] mx-auto px-4 w-full flex-grow">
         {children}
