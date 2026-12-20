@@ -24,10 +24,10 @@
 
 ## 2. Configuração do ambiente
 
-- [ ] Projeto React + Vite + TypeScript + Tailwind iniciado com `npm run dev` e `npm run build` funcionando (comandos oficiais do projeto). — _TASK-001_
-- [ ] `tsc` em modo strict passando (sem erros de tipos). — _TASK-001_
-- [ ] Lint e formatação configurados e executando (sem falhas bloqueantes). — _TASK-001_
-- [ ] Estrutura de pastas prevê rotas, componentes, hooks, `lib/supabase`, `styles` (acesso ao Supabase em local único). — _TASK-001_
+- [x] Projeto React + Vite + TypeScript + Tailwind iniciado com `npm run dev` e `npm run build` funcionando (comandos oficiais do projeto). — _TASK-001_
+- [x] `tsc` em modo strict passando (sem erros de tipos). — _TASK-001_
+- [x] Lint e formatação configurados e executando (sem falhas bloqueantes). — _TASK-001_
+- [x] Estrutura de pastas prevê rotas, componentes, hooks, `lib/supabase`, `styles` (acesso ao Supabase em local único). — _TASK-001_
 - [ ] Variáveis do cliente documentadas (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) e fora de versionamento/secrets; `.env` ignorado. — _TASK-002-b (config/docs), TASK-016 (documentação final)_
 - [ ] Projeto Supabase criado (Auth e-mail+senha com confirmação de e-mail) e plano/limites de e-mail verificados. — _TASK-002-a_
 - [ ] Chave do Groq configurada **somente** como variável da Edge Function; modelo gratuito escolhido e documentado (finalização documental em TASK-016). — _TASK-009-a implanta; TASK-016 documenta_

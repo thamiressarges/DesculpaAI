@@ -29,6 +29,7 @@ Notas de legibilidade:
 - Dependências: —
 - Prioridade: crítica
 - Complexidade: M
+- Status: **CONCLUÍDA** — Issue #1, PR #18 (mergeado em main). Verificações: typecheck, lint, format:check, build passaram. `npm run dev` iniciado em http://localhost:5173.
 - Observações técnicas: `DESIGN_SYSTEM.md` não informa versões de bibliotecas; usar versões atuais estáveis da stack declarada no PRD (React + Vite + Tailwind + Supabase JS + Groq via Edge Function). Fonte `Inter Tight`: definir fallback (`sans-serif`) caso não houver carregamento.
 - **Limites de escopo (evita crescimento além de M):** esta tarefa entrega apenas esqueleto/build/lint/tsc/estrutura de pastas/tokens básicos e um `Navbar`/`Footer` **placeholder**. Layout das telas, componentes reutilizáveis (botões, inputs, modal, toast) e responsividade detalhada **não** pertencem aqui — vão para TASK-003 e TASK-015.
 
