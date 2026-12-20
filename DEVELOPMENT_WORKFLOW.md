@@ -123,14 +123,14 @@ sobrescreva trabalho remoto.
 Implemente exclusivamente os critérios de aceite da Issue, respeitando
 `PRD.md`, arquitetura e convenções existentes.
 
--   Faça alterações pequenas e coerentes.
--   Reutilize padrões existentes.
--   Adicione ou atualize testes relevantes.
--   Atualize documentação quando necessário.
--   Não faça refatorações amplas sem justificativa.
--   Não adicione funcionalidades fora do escopo.
--   Não altere dependências sem necessidade e justificativa.
--   Não modifique a `main`.
+- Faça alterações pequenas e coerentes.
+- Reutilize padrões existentes.
+- Adicione ou atualize testes relevantes.
+- Atualize documentação quando necessário.
+- Não faça refatorações amplas sem justificativa.
+- Não adicione funcionalidades fora do escopo.
+- Não altere dependências sem necessidade e justificativa.
+- Não modifique a `main`.
 
 Se descobrir requisito ausente, necessidade de mudança de arquitetura ou
 alteração de escopo, pare e consulte o usuário. Não tome essa decisão
@@ -221,16 +221,16 @@ de aceite continuam atendidos.
 
 Não peça autorização para merge nem encerre o ciclo.
 
--   **CI falhou:** investigue, corrija na branch da Issue, faça push da
-    correção e aguarde os checks rodarem novamente.
--   **Revisão apontou defeito:** avalie, corrija quando pertinente,
-    responda com evidências e aguarde nova revisão quando necessária.
--   **Conflito de merge:** identifique arquivos e causa. Resolva na
-    branch da Issue somente se for claro e seguro, preservando as
-    alterações de terceiros. Se houver ambiguidade ou risco de perda de
-    trabalho, pare e consulte o usuário. Depois da resolução, execute
-    novamente os testes e checks necessários.
--   **Critério de aceite não atendido:** corrija e valide novamente.
+- **CI falhou:** investigue, corrija na branch da Issue, faça push da
+  correção e aguarde os checks rodarem novamente.
+- **Revisão apontou defeito:** avalie, corrija quando pertinente,
+  responda com evidências e aguarde nova revisão quando necessária.
+- **Conflito de merge:** identifique arquivos e causa. Resolva na
+  branch da Issue somente se for claro e seguro, preservando as
+  alterações de terceiros. Se houver ambiguidade ou risco de perda de
+  trabalho, pare e consulte o usuário. Depois da resolução, execute
+  novamente os testes e checks necessários.
+- **Critério de aceite não atendido:** corrija e valide novamente.
 
 Não ignore proteções da branch nem faça merge com checks obrigatórios
 falhando. Depois de qualquer correção, confirme novamente que o PR está
@@ -277,8 +277,7 @@ verificado.
 
 Faça uma verificação final do Git e do GitHub.
 
-Apresente um relatório com: 1. Issue concluída: número, título e link;
-2. PR integrado: número, link e commit; 3. resumo da implementação; 4.
+Apresente um relatório com: 1. Issue concluída: número, título e link; 2. PR integrado: número, link e commit; 3. resumo da implementação; 4.
 principais arquivos alterados; 5. testes e verificações executados e
 seus resultados; 6. confirmação das correções feitas ou limitações; 7.
 documentos atualizados; 8. pendências e débitos técnicos; 9. estado
@@ -294,8 +293,7 @@ Pergunte:
 **"O ciclo da Issue #\[NÚMERO\] foi concluído. Posso iniciar o próximo
 ciclo e selecionar outra Issue elegível?"**
 
-Aguarde autorização explícita. Só então comece um novo ciclo pela Etapa
-1.
+Aguarde autorização explícita. Só então comece um novo ciclo pela Etapa 1.
 
 ## 13. Quando parar e pedir ajuda
 
@@ -326,7 +324,7 @@ Uma pergunta ou conversa casual não é autorização para alterar código.
 Se não houver instrução clara para começar ou continuar, explique o
 estado atual e aguarde.
 
-------------------------------------------------------------------------
+---
 
 **Resumo:** execute autonomamente uma Issue por vez; corrija e valide
 todos os erros antes de avançar; nunca faça merge sem aprovação
