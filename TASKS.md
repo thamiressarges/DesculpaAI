@@ -93,6 +93,7 @@ Notas de legibilidade:
 - Prioridade: crítica
 - Complexidade: M
 - Observações técnicas: usar o cliente Supabase de browser para sessão; não duplicar lógica de auth em cada página.
+- Status: **CONCLUÍDA** — Issue #4, PR #21 (mergeado em main). Verificações: typecheck, lint, format:check, build passaram.
 
 ---
 
@@ -115,6 +116,7 @@ Notas de legibilidade:
 - Complexidade: M
 - Observações técnicas: seguir `Input / Password` e estados do Design System. A tela de cadastro do Penpot tem 1440×942; conferir layout no arquivo.
 - **Limites de escopo (evita crescimento além de M):** esta tarefa entrega o formulário de cadastro + checklist de senha + chamada de cadastro com confirmação de e-mail. Layout fino/conferência visual contra Penpot, `Input/Password` reutilizado e acessibilidade final são de TASK-003/TASK-015. Reenvio de e-mail e o erro de login não confirmado ficam em TASK-006/TASK-007 (não reimplementar aqui).
+- Status: **CONCLUÍDA** — Issue #5, PR #22 (mergeado em main). Verificações: typecheck, lint, format:check, build passaram.
 
 **TASK-006 — Tela/mensagem pós-registro e reenvio de e-mail de confirmação (RF04)**
 

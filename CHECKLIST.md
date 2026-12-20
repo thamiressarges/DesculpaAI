@@ -36,7 +36,7 @@
 
 ## 3. Arquitetura e estrutura inicial
 
-- [ ] Rotas implementadas: `/`, `/cadastro`, `/login`, `/gerador`, `/minhas-desculpas`, sem rotas quebradas. — _TASK-004_
+- [x] Rotas implementadas: `/`, `/cadastro`, `/login`, `/gerador`, `/minhas-desculpas`, sem rotas quebradas. — _TASK-004_
 - [ ] Hook/contexto de sessão Supabase em local único (sem duplicar lógica de auth por página). — _TASK-004_
 - [x] Componentes compartilhados implementados uma vez e reutilizados: `Brand Logo`, `Navbar` deslogado/autenticado, `Footer`, `Button`, `Pill / Filter`, `Input / Text`, `Input / Password` (mostrar/ocultar), `Textarea`, `Modal / Confirm Delete`, `Toast / Success` e variante de erro. — _TASK-003 (003-a a 003-c)_
 - [x] Tokens de design aplicados (cor primária `#2563EB`, fundo `#F8FAFC`, superfície `#FFFFFF`, `Inter Tight` com fallback `sans-serif`), sem sombras, conforme `DESIGN_SYSTEM.md`. — _TASK-003-a (tokens); TASK-001 fornece base/tokens iniciais_
@@ -68,13 +68,13 @@
 
 ## 6. Frontend e interface
 
-- [ ] Home (`/`): propósito + CTA "Começar"; autenticado redireciona para `/gerador`, visitante para `/login`. — _RF01 / TASK-004_
-- [ ] Registro (`/cadastro`) com e-mail/senha e confirmação de e-mail pelo Supabase. — _RF02 / TASK-005_
-- [ ] Validação de senha forte em tempo real com os 5 critérios (8+ caracteres, maiúscula, minúscula, número, especial), bloqueio de envio e feedback visual/aria. — _RF03 / TASK-005_
+- [x] Home (`/`): propósito + CTA "Começar"; autenticado redireciona para `/gerador`, visitante para `/login`. — _RF01 / TASK-004_
+- [x] Registro (`/cadastro`) com e-mail/senha e confirmação de e-mail pelo Supabase. — _RF02 / TASK-005_
+- [x] Validação de senha forte em tempo real com os 5 critérios (8+ caracteres, maiúscula, minúscula, número, especial), bloqueio de envio e feedback visual/aria. — _RF03 / TASK-005_
 - [ ] Tela/mensagem pós-registro orientando verificação de e-mail; login sem confirmação mostra erro claro com ação de reenvio via toast. Reenvio é implementado em TASK-006; TASK-007 apenas oferece/redireciona para a ação (006 não depende de 007 para implementar). — _RF04 / TASK-006, TASK-007_
 - [ ] Login (`/login`) com redirecionamento para `/gerador` e tratamento de credenciais inválidas/e-mail não confirmado; logout encerra sessão e leva a `/`. — _RF05/RF06 / TASK-007_
 - [ ] Navbar dinâmica: links Gerador/Minhas Desculpas, e-mail do usuário e Logout (autenticado; visível, ação em TASK-007); versão deslogada quando visitante. — _RF06 / TASK-003-a (componentes), TASK-004 (estado/rotas), TASK-007 (ação)_
-- [ ] Proteção de rotas: `/gerador` e `/minhas-desculpas` redirecionam visitantes a `/login`. — _RF07 / TASK-004_
+- [x] Proteção de rotas: `/gerador` e `/minhas-desculpas` redirecionam visitantes a `/login`. — _RF07 / TASK-004_
 - [ ] Formulário de geração (`/gerador`): textarea com min. 10/max. 500 e contador, Categoria (padrão `Trabalho`) e Tom (padrão `Sério`), erros e labels acessíveis; aviso LGPD discreto perto da situação. — _RF08 / TASK-008_
 - [ ] Estados de geração: loading, botão desabilitado durante a requisição, resultado em texto puro (sem `dangerouslySetInnerHTML`). — _RF09 / TASK-010-a_
 - [ ] "Gerar novamente" repete mantendo situação/categoria/tom. — _RF10 / TASK-010-a_
