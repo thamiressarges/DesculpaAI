@@ -2,8 +2,8 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Layout } from "./layout/Layout";
 import { RequireAuth } from "./components/RequireAuth";
 import { useAuth } from "./hooks/useAuth";
+import { Cadastro } from "./routes/Cadastro";
 
-const Cadastro = () => <div className="p-8">Cadastro</div>;
 const Login = () => <div className="p-8">Login</div>;
 const Gerador = () => <div className="p-8">Gerador de Desculpas</div>;
 const MinhasDesculpas = () => <div className="p-8">Minhas Desculpas</div>;
