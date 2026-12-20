@@ -14,6 +14,7 @@ Notas de legibilidade:
 ## Épico 0 — Fundação técnica (setup, ambiente, banco, design tokens)
 
 **TASK-001 — Provisionamento do projeto (Vite + React + TypeScript + Tailwind) e ambiente base**
+- Issue vinculada: #1 (https://github.com/thamiressarges/DesculpaAI/issues/1)
 - Épico/módulo: Fundação técnica
 - Requisitos relacionados: base para RF01–RF17 e RNF03/RNF04 (compatibilidade/responsividade)
 - Objetivo: criar o esqueleto da SPA que toda a aplicação usará.
@@ -30,6 +31,7 @@ Notas de legibilidade:
 - **Limites de escopo (evita crescimento além de M):** esta tarefa entrega apenas esqueleto/build/lint/tsc/estrutura de pastas/tokens básicos e um `Navbar`/`Footer` **placeholder**. Layout das telas, componentes reutilizáveis (botões, inputs, modal, toast) e responsividade detalhada **não** pertencem aqui — vão para TASK-003 e TASK-015.
 
 **TASK-002 — Configuração do Supabase (projeto, Auth, banco, RLS, variáveis)**
+- Issue vinculada: #2 (https://github.com/thamiressarges/DesculpaAI/issues/2)
 - Épico/módulo: Fundação técnica / Dados
 - Requisitos relacionados: RF02, RF07, RF11, RF12, RNF04; seção 8 (JWT/RLS)
 - Objetivo: fornecer ambiente Supabase configurado e acesso seguro ao banco.
@@ -46,6 +48,7 @@ Notas de legibilidade:
 - Observações técnicas: RLS deve ser testado antes de qualquer UI salvar dados. Limite de e-mails do plano gratuito pode afetar RF04 (risco documentado no PRD).
 
 **TASK-003 — Tokens de design, layout base e componentes compartilhados**
+- Issue vinculada: #3 (https://github.com/thamiressarges/DesculpaAI/issues/3)
 - Épico/módulo: Fundação técnica / UI
 - Requisitos relacionados: RF16 (toasts), RF06 (navbar), RNF03/RNF04; seções 2–12 do `DESIGN_SYSTEM.md`
 - Objetivo: padronizar UI para reuso e consistência entre telas.
@@ -69,6 +72,7 @@ Notas de legibilidade:
   - Cada sub-PR mantém os requisitos e critérios de aceite originais; a complexidade `G` da 003 refere-se ao conjunto.
 
 **TASK-004 — Estrutura de rotas, autenticação e proteção de rotas**
+- Issue vinculada: #4 (https://github.com/thamiressarges/DesculpaAI/issues/4)
 - Épico/módulo: Fundação técnica / Navegação
 - Requisitos relacionados: RF01, RF05, RF06, RF07
 - Objetivo: definir roteamento e estado de sessão base.
@@ -90,6 +94,7 @@ Notas de legibilidade:
 ## Épico 1 — Autenticação (cadastro, validação, pós-registro, login)
 
 **TASK-005 — Página de Registro (`/cadastro`) e validação de senha forte (RF02, RF03)**
+- Issue vinculada: #5 (https://github.com/thamiressarges/DesculpaAI/issues/5)
 - Épico/módulo: Autenticação
 - Requisitos relacionados: RF02, RF03; seção 8 (acessibilidade)
 - Objetivo: permitir cadastro com e-mail/senha e bloquear envio quando a senha não atende ao padrão.
@@ -106,6 +111,7 @@ Notas de legibilidade:
 - **Limites de escopo (evita crescimento além de M):** esta tarefa entrega o formulário de cadastro + checklist de senha + chamada de cadastro com confirmação de e-mail. Layout fino/conferência visual contra Penpot, `Input/Password` reutilizado e acessibilidade final são de TASK-003/TASK-015. Reenvio de e-mail e o erro de login não confirmado ficam em TASK-006/TASK-007 (não reimplementar aqui).
 
 **TASK-006 — Tela/mensagem pós-registro e reenvio de e-mail de confirmação (RF04)**
+- Issue vinculada: #6 (https://github.com/thamiressarges/DesculpaAI/issues/6)
 - Épico/módulo: Autenticação
 - Requisitos relacionados: RF04, RF16
 - Objetivo: orientar o usuário a confirmar o e-mail e permitir reenvio.
@@ -120,6 +126,7 @@ Notas de legibilidade:
 - Observações técnicas: separar responsabilidade — 006 cuida da tela/mensagem pós-registro e do reenvio; o erro de "e-mail não confirmado" no login é tratado em TASK-007 (que também depende de 005/004), sem duplicar validação. 007 apenas exibe o erro e orienta o usuário à ação de reenvio implementada em 006. Mensagem deve ser independente de provider de e-mail; configurar SMTP/atenção ao limite gratuito (risco do PRD).
 
 **TASK-007 — Login (`/login`) e logout**
+- Issue vinculada: #7 (https://github.com/thamiressarges/DesculpaAI/issues/7)
 - Épico/módulo: Autenticação
 - Requisitos relacionados: RF05, RF06, RF16
 - Objetivo: autenticar usuário e encerrar sessão com redirecionamento.
@@ -139,6 +146,7 @@ Notas de legibilidade:
 ## Épico 2 — Gerador de desculpas (`/gerador`)
 
 **TASK-008 — Formulário de Geração: situação, categoria e tom (RF08)**
+- Issue vinculada: #8 (https://github.com/thamiressarges/DesculpaAI/issues/8)
 - Épico/módulo: Gerador
 - Requisitos relacionados: RF08; seção 8 (LGPD)
 - Objetivo: coletar situação (10–500 caracteres), categoria e tom com padrões definidos.
@@ -154,6 +162,7 @@ Notas de legibilidade:
 - Observações técnicas: mapping UI `Trabalho/Família/Amigos` → banco `trabalho/familia/amigos`; `Sério/Engraçado/Triste` → `serio/engracado/triste`.
 
 **TASK-009 — Edge Function de geração (proxy autenticado para Groq) e integração**
+- Issue vinculada: #9 (https://github.com/thamiressarges/DesculpaAI/issues/9)
 - Épico/módulo: Gerador / Integração
 - Requisitos relacionados: RF09, RNF01, RNF02; seção 8 (JWT/chave), seção 11 (429)
 - Objetivo: criar endpoint seguro que chama o Groq sem expor chave no cliente e retorna texto puro.
@@ -176,6 +185,7 @@ Notas de legibilidade:
   - Cada sub-PR mantém os requisitos e critérios de aceite originais; a complexidade `G` refere-se ao conjunto.
 
 - **TASK-010 — Estado de resultado, "Gerar novamente" e salvamento manual (RF09, RF10, RF11)**
+- Issue vinculada: #10 (https://github.com/thamiressarges/DesculpaAI/issues/10)
 - Épico/módulo: Gerador
 - Requisitos relacionados: RF09, RF10, RF11, RF16
 - Objetivo: exibir desculpa, permitir nova variação e salvar manualmente com feedback.
@@ -194,6 +204,7 @@ Notas de legibilidade:
 ## Épico 3 — Minhas Desculpas (`/minhas-desculpas`)
 
 **TASK-011 — Lista em tabela com filtro por categoria (RF12, RF13, RF17)**
+- Issue vinculada: #11 (https://github.com/thamiressarges/DesculpaAI/issues/11)
 - Épico/módulo: Minhas Desculpas
 - Requisitos relacionados: RF12, RF13, RF17; RNF03
 - Objetivo: exibir os registros do usuário em tabela com filtro e estados vazios/erro.
@@ -216,6 +227,7 @@ Notas de legibilidade:
 - **Detalhamento de sub-PRs:** **011-a** cobre a listagem em tabela, o filtro por categoria, a consulta restrita ao usuário e a apresentação dos botões Copiar/Excluir (ações em 012/013); **011-b** cobre estados vazios distintos, erro de API com recarregar e scroll horizontal (RNF03).
 
 **TASK-012 — Cópia rápida com toast (RF14, RF16)**
+- Issue vinculada: #12 (https://github.com/thamiressarges/DesculpaAI/issues/12)
 - Épico/módulo: Minhas Desculpas
 - Requisitos relacionados: RF14, RF16; seção 8 (acessibilidade)
 - Objetivo: copiar desculpa com feedback e tratamento de falha de permissão.
@@ -230,6 +242,7 @@ Notas de legibilidade:
 - Observações técnicas: `navigator.clipboard` pode falhar em contextos não seguros (ex.: `http` não-local); tratar exceção e validar também em contexto não seguro.
 
 **TASK-013 — Exclusão com modal de confirmação (RF15, RF16)**
+- Issue vinculada: #13 (https://github.com/thamiressarges/DesculpaAI/issues/13)
 - Épico/módulo: Minhas Desculpas
 - Requisitos relacionados: RF15, RF16; seção 8 (acessibilidade)
 - Objetivo: excluir registro com confirmação, loading e feedback.
@@ -249,6 +262,7 @@ Notas de legibilidade:
 ## Épico 4 — Qualidade: testes, acessibilidade, segurança e documentação
 
 **TASK-014 — Testes de unidade/integração dos fluxos e validações**
+- Issue vinculada: #14 (https://github.com/thamiressarges/DesculpaAI/issues/14)
 - Épico/módulo: Qualidade
 - Requisitos relacionados: RF01, RF02, RF03, RF04, RF05, RF06, RF07, RF08, RF09, RF10, RF11, RF12, RF13, RF14, RF15, RF16, RF17; RNF01/RNF02 (comportamentos); RNF03; RNF04; seção 8 (segurança, privacidade, acessibilidade).
 - Objetivo: cobrir regras críticas com testes executáveis.
@@ -269,6 +283,7 @@ Notas de legibilidade:
   - Cada subitem mantém os critérios de aceite originais; a complexidade `G` refere-se ao conjunto.
 
 **TASK-015 — Acessibilidade e responsividade (validação final)**
+- Issue vinculada: #15 (https://github.com/thamiressarges/DesculpaAI/issues/15)
 - Épico/módulo: Qualidade
 - Requisitos relacionados: RNF03, RNF04; seção 8 (acessibilidade), seções 10–12 do Design System
 - Objetivo: garantir navegação por teclado, contraste/labels e comportamento responsivo/compatível.
@@ -284,6 +299,7 @@ Notas de legibilidade:
 - Observações técnicas: sem artboards mobile/tablet no Penpot — comportamento definido no "Pontos que precisam de decisão humana" (item 3): empilhamento de grids, scroll horizontal na tabela, sem criar arteboards para o MVP.
 
 **TASK-016 — Documentação, configuração de deploy e operação (env vars, SMTP, Groq)**
+- Issue vinculada: #16 (https://github.com/thamiressarges/DesculpaAI/issues/16)
 - Épico/módulo: Qualidade / Operação
 - Requisitos relacionados: documenta/configura RF02, RF09 e RF11; seção 10/11 (integrações, riscos), RNF02
 - Objetivo: tornar o projeto configurável e reproduzível para revisão/deploy.
@@ -298,6 +314,7 @@ Notas de legibilidade:
 - Observações técnicas: não incluir segredos no repositório; usar gerenciamento de variáveis da plataforma. Documentar SMTP do Supabase (com fallback: ajuste só se necessário para testar RF04) e o modelo Groq padrão `llama-3.1-8b-instant` (configurável).
 
 **TASK-017 — Validação de aceite do MVP (RF01–RF17, RNF01–RNF04)**
+- Issue vinculada: #17 (https://github.com/thamiressarges/DesculpaAI/issues/17)
 - Épico/módulo: Qualidade / Fechamento
 - Requisitos relacionados: RF01–RF17, RNF01–RNF04; seção 12 (critérios de conclusão)
 - Objetivo: verificar que todos os requisitos aprovados estão implementados e testáveis.
