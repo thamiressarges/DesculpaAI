@@ -28,7 +28,7 @@
 - [x] `tsc` em modo strict passando (sem erros de tipos). — _TASK-001_
 - [x] Lint e formatação configurados e executando (sem falhas bloqueantes). — _TASK-001_
 - [x] Estrutura de pastas prevê rotas, componentes, hooks, `lib/supabase`, `styles` (acesso ao Supabase em local único). — _TASK-001_
-- [ ] Variáveis do cliente documentadas (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) e fora de versionamento/secrets; `.env` ignorado. — _TASK-002-b (config/docs), TASK-016 (documentação final)_
+- [x] Variáveis do cliente documentadas (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) e fora de versionamento/secrets; `.env` ignorado. — _TASK-002-b (config/docs), TASK-016 (documentação final)_
 - [ ] Projeto Supabase criado (Auth e-mail+senha com confirmação de e-mail) e plano/limites de e-mail verificados. — _TASK-002-a_
 - [ ] Chave do Groq configurada **somente** como variável da Edge Function; modelo gratuito escolhido e documentado (finalização documental em TASK-016). — _TASK-009-a implanta; TASK-016 documenta_
 - [ ] (Decisão registrada, não evidência) contas Supabase/Groq, modelo Groq (`llama-3.1-8b-instant`) e cotas (plano gratuito, monitorar 429) registradas; a validação de geração aguarda configurar as chaves. — _TASKS.md_
@@ -47,7 +47,7 @@
 ## 4. Banco de dados e migrações
 
 - [ ] Tabela `desculpas` criada com `id` (uuid PK, `gen_random_uuid()`), `user_id` (FK → `auth.users.id`, not null), `situacao` (text, not null, check 10–500), `desculpa` (text, not null), `categoria` (check `trabalho|familia|amigos`), `tom` (check `serio|engracado|triste`) e `created_at` (timestamptz, default `now()`). — _TASK-002-a_
-- [ ] Migrações/SQL versionadas (quando aplicável) e reproduzíveis em ambiente novo. — _TASK-002-a/b (conforme sub-PR de migração)_
+- [x] Migrações/SQL versionadas (quando aplicável) e reproduzíveis em ambiente novo. — _TASK-002-a/b (conforme sub-PR de migração)_
 - [ ] RLS habilitado com políticas `SELECT`, `INSERT`, `DELETE` restritas a `auth.uid() = user_id`. — _TASK-002-a_
 - [ ] Teste de RLS com três operações: usuário A não lê/altera **nem insere** registros de usuário B (vazio ou erro). — _TASK-002-b (teste manual de RLS com dois usuários)_
 - [ ] Mapping UI ↔ banco confirmado (`Trabalho/Família/Amigos` → `trabalho/familia/amigos`; `Sério/Engraçado/Triste` → `serio/engracado/triste`). — _TASK-008, TASK-011_
@@ -107,7 +107,7 @@
 - [ ] Prompt injection: `system` e `user` separados rigidamente; **teste obrigatório de payload** (system prompt intacto, injeção isolada na mensagem de usuário) com asserts determinísticos; teste de comportamento "resposta não segue a instrução" é opcional/com mock ou limitação declarada. — _seção 8 / TASK-009_
 - [ ] XSS: resposta sempre renderizada como texto puro, sem `dangerouslySetInnerHTML`. — _seção 8 / TASK-010_
 - [ ] RLS ativo e testado para `SELECT`/`INSERT`/`DELETE` por usuário. — _seção 8 / TASK-002-a/b_
-- [ ] Nenhuma chave secreta no bundle/cliente; service role fora do cliente; `.env`/secrets fora de versionamento. — _seção 8 / TASK-002-b, TASK-016 (documental)_
+- [x] Nenhuma chave secreta no bundle/cliente; service role fora do cliente; `.env`/secrets fora de versionamento. — _seção 8 / TASK-002-b, TASK-016 (documental)_
 - [ ] Aviso de privacidade/LGPD perto do campo de situação (não inserir dados pessoais sensíveis/nomes reais de terceiros; texto vai ao Groq). — _seção 8 / TASK-008_
 - [ ] Riscos documentados e mitigados: cota/429 do Groq (timeout, cooldown 3s, rate limit) e limite de e-mails do plano gratuito. — _RNF02 / seção 11 / TASK-009 (impl.), TASK-016 (doc)_
 - [ ] Validação de `situacao` (10–500) também na Edge Function, com erro amigável para chamadas diretas à API (não confiar só no banco/front); teste de payload com 9 e de 501 caracteres. — _RF08/RNF01 / TASK-009, TASK-014_

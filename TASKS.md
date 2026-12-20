@@ -50,6 +50,7 @@ Notas de legibilidade:
 - Prioridade: crítica
 - Complexidade: M
 - Observações técnicas: RLS deve ser testado antes de qualquer UI salvar dados. Limite de e-mails do plano gratuito pode afetar RF04 (risco documentado no PRD).
+- Status: **CONCLUÍDA** — Issue #2, PR #19 (mergeado em main). Migração SQL versionada, variáveis de ambiente documentadas (.env.example), SUPABASE_SETUP.md com passos de provisionamento e teste de RLS. Teste manual de RLS com dois usuários pendente (requer aplicação da migration no Supabase).
 
 **TASK-003 — Tokens de design, layout base e componentes compartilhados**
 
